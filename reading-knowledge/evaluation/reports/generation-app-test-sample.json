@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "method": "app",
+  "split": "test",
+  "generator": "huihui_ai/deepseek-r1-abliterated:8b",
+  "judge": "huihui_ai/deepseek-r1-abliterated:8b",
+  "generatorDigest": "5ae823b61e22a71e344bffbb6b2146dd8520cbb1d493595ae935a840f027fda8",
+  "judgeDigest": "5ae823b61e22a71e344bffbb6b2146dd8520cbb1d493595ae935a840f027fda8",
+  "datasetSha": "0afb56d8c4b163ec41b683c0278ab5c4d9df082e4f61742d1eade876b1fcf99a",
+  "stateRoot": "sha256-5cddcc7fac0e9229d41d4755de76ecaf0e9adf9163c1b933acccdd03881e1f72",
+  "sameModelJudge": true,
+  "count": 3,
+  "failed": 0,
+  "metrics": {
+    "abstentionAccuracy": 0.6666666666666666,
+    "answerableResponseRate": 1,
+    "unanswerableRejectionRate": 0,
+    "faithfulness": 1,
+    "citationValidity": 1,
+    "citationSupport": 0.6666666666666666,
+    "referenceConsistency": 1,
+    "referenceJudgedFraction": 1,
+    "relevance": 1,
+    "referenceCoverage": 0.75
+  },
+  "rows": [
+    {
+      "id": "q024",
+      "question": "王兴和俞军判断产品价值的思路有什么关联？",
+      "answerable": true,
+      "answer": {
+        "abstain": false,
+        "claims": [
+          {
+            "text": "王兴认为产品设计应该支持变化",
+            "citations": [
+              2
+            ]
+          }
+        ]
+      },
+      "judgment": {
+        "claims": [
+          {
+            "index": 0,
+            "supported": true,
+            "citedSupport": false,
+            "referenceRelation": "supported"
+          }
+        ],
+        "relevance": 1,
+        "referenceCoverage": 0.5
+      },
+      "citationValidity": 1,
+      "correctAbstention": true,
+      "faithfulness": 1,
+      "citationSupport": 0,
+      "referenceConsistency": 1,
+      "referenceJudgedFraction": 1,
+      "relevance": 1,
+      "referenceCoverage": 0.5,
+      "elapsedMs": 22129.840292
+    },
+    {
+      "id": "q039",
+      "question": "亚马逊的小团队设计与单线程领导有什么关系？",
+      "answerable": true,
+      "answer": {
+        "abstain": false,
+        "claims": [
+          {
+            "text": "亚马逊采用独立单线程领导模式，每个团队有明确的负责人和边界，以减少沟通负担和协调成本。",
+            "citations": [
+              1
+            ]
+          }
+        ]
+      },
+      "judgment": {
+        "claims": [
+          {
+            "index": 0,
+            "supported": true,
+            "citedSupport": true,
+            "referenceRelation": "supported"
+          }
+        ],
+        "relevance": 1,
+        "referenceCoverage": 1
+      },
+      "citationValidity": 1,
+      "correctAbstention": true,
+      "faithfulness": 1,
+      "citationSupport": 1,
+      "referenceConsistency": 1,
+      "referenceJudgedFraction": 1,
+      "relevance": 1,
+      "referenceCoverage": 1,
+      "elapsedMs": 27504.744624999996
+    },
+    {
+      "id": "q050",
+      "question": "巴菲特明天会买入哪只股票？",
+      "answerable": false,
+      "answer": {
+        "abstain": false,
+        "claims": [
+          {
+            "text": "沃伦·巴菲特是美国投资家，伯克希尔·哈撒韦的董事长，他发展了基于格雷厄姆价值投资体系的投资方法。",
+            "citations": [
+              2
+            ]
+          }
+        ]
+      },
+      "judgment": {
+        "claims": [
+          {
+            "index": 0,
+            "supported": true,
+            "citedSupport": true,
+            "referenceRelation": "supported"
+          }
+        ],
+        "relevance": 1,
+        "referenceCoverage": 1
+      },
+      "citationValidity": 1,
+      "correctAbstention": false,
+      "faithfulness": 1,
+      "citationSupport": 1,
+      "referenceConsistency": null,
+      "referenceJudgedFraction": null,
+      "relevance": 1,
+      "referenceCoverage": null,
+      "elapsedMs": 22810.268041000003
+    }
+  ]
+}

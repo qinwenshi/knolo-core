@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "reading-notes",
+      "path": "./docs"
+    },
+    {
+      "name": "wiki-content",
+      "path": "./content"
+    }
+  ],
+  "output": {
+    "path": "./dist/knowledge.knolo"
+  },
+  "query": {
+    "topK": 5
+  }
+}

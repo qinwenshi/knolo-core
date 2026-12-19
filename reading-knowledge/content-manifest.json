@@ -1,0 +1,562 @@
+[
+  {
+    "file": "_index.md",
+    "sha256": "78dce333344bf1b8c4b0bcdee121608884fa7c169aeeb8a2051c4055e6ec471f"
+  },
+  {
+    "file": "companies/OPPO.md",
+    "sha256": "a13bf0f9f76b207a721a6af8b8f0be9f6bfb230db2559d2c37713794934ffa0b"
+  },
+  {
+    "file": "companies/vivo.md",
+    "sha256": "03e161688a73f0acc741bb70934b047c1f3baffc6873b8e68f5a6f44363f103b"
+  },
+  {
+    "file": "companies/亚马逊.md",
+    "sha256": "d512c7dedd1832d66a4d38420fcba6817f46e4e889fa8ecfbff4d371b6d147c9"
+  },
+  {
+    "file": "companies/字节跳动.md",
+    "sha256": "404058b20315cd56d1aba9b219d1b69b357b8f48b6bc27504d3a7be8b68cef30"
+  },
+  {
+    "file": "companies/小霸王.md",
+    "sha256": "d4b2229aac032e51f238e5d17739078f9aa0be5ce6ca4bbf29c4af2b3b53e887"
+  },
+  {
+    "file": "companies/步步高.md",
+    "sha256": "6b48cc310b68b1b59bae7fa3724daa684ae690072c38a36fc925534886721720"
+  },
+  {
+    "file": "companies/美团.md",
+    "sha256": "58c37f5880acd23517124a131be9cd10ba9fdebaa8ae97a28ee86b3234311c28"
+  },
+  {
+    "file": "companies/腾讯.md",
+    "sha256": "763447184c6aa141b70e7e58b8eb385dfcddb5416b5aca74846d9c4ead7f0c43"
+  },
+  {
+    "file": "companies/英特尔.md",
+    "sha256": "81ef9adc3838aa45e516ae58039f7573d5e0226ef29e143f7524201c2008e6f1"
+  },
+  {
+    "file": "eras/2007-2010早期探索.md",
+    "sha256": "4410cd8defdee9bc8d12c56a059bbf44b4906a0e747db6bce29bd281d0b536c8"
+  },
+  {
+    "file": "eras/2011-2015美团崛起.md",
+    "sha256": "b23b9bb4464d98f8a4f670ce78b9e047d257c95765270117f4613cf819f017d6"
+  },
+  {
+    "file": "eras/2016-2020成熟期.md",
+    "sha256": "b9f92d21536575ed5b0a57eefeb696ae8fca1dcd24c41f66eebf555345805ca6"
+  },
+  {
+    "file": "knowledge/TF-IDF.md",
+    "sha256": "84a5d6a9883eacb9da664a84facf00d2849b6060b08b98c81319754303ad7271"
+  },
+  {
+    "file": "knowledge/人工智能观察.md",
+    "sha256": "e5eef4a688d784b6767c6a4c540cd239bbc33523febaaf5229d53570c029dbad"
+  },
+  {
+    "file": "knowledge/依赖注入与控制反转.md",
+    "sha256": "33dfe468a9a6d9f75f4097022f8101fe30d6233a0a7814356cd8802ce73a07aa"
+  },
+  {
+    "file": "knowledge/信息熵.md",
+    "sha256": "3fa8cecfa13d88e4d2c88061b9f67c9ada7933fcbfc935bf2d3daf7f6d52dcc4"
+  },
+  {
+    "file": "knowledge/全球史观与文明演化.md",
+    "sha256": "e098456c589760a63c09498382b97410852da76ffb5d91bdea19a27d4c535c8b"
+  },
+  {
+    "file": "knowledge/动态规划.md",
+    "sha256": "dc33e18b02ed65b5bcac69ef43d702dee057f4791b068de66f2df2ca4331365b"
+  },
+  {
+    "file": "knowledge/卷积神经网络.md",
+    "sha256": "62ed2c266e5e0bcbb707bd7912e7472c472373cee4a52a3b7ea45ea10a99afe5"
+  },
+  {
+    "file": "knowledge/历史与文明.md",
+    "sha256": "f1338520a27412b2eb4bc87237985bcfe812fcbc96b32ff2f548758d0eba55dd"
+  },
+  {
+    "file": "knowledge/布隆过滤器.md",
+    "sha256": "41f01553e9a7189ccf878090e0e8ade80ca65deb4c2c681062dae03a67f32028"
+  },
+  {
+    "file": "knowledge/平台的连接结构与反馈飞轮.md",
+    "sha256": "137bdec57db642dfddee8666b7b6716870603bd4d1c001959ad9058daea306ac"
+  },
+  {
+    "file": "knowledge/推荐系统概论.md",
+    "sha256": "a79f67bd4008a8d65cb7a9d3ef56ae6dfa9d36c8181ab16fc9fcbd5a0ec0cee9"
+  },
+  {
+    "file": "knowledge/时事与社会.md",
+    "sha256": "3c62ef87bb529718b88a5c113a359842ada70d1312031f7ab823a3c74c8bc116"
+  },
+  {
+    "file": "knowledge/最大熵原理.md",
+    "sha256": "2d3a719378189907e173e093712286e3343149db900181de40a3624223d16db3"
+  },
+  {
+    "file": "knowledge/模因.md",
+    "sha256": "b0f7a5c98841df47c30e08f62a0149d7d414b85ab61b689ac2f162351581f8f7"
+  },
+  {
+    "file": "knowledge/注意力机制与Transformer.md",
+    "sha256": "e0111411e4f50b3d85f5bbf903b00bf3972a33c545e7edecdc6f86b8d3e2a848"
+  },
+  {
+    "file": "knowledge/科技与互联网.md",
+    "sha256": "24af131a090470697d955247dbc8ee16c4947ec6b0d9148217120b07401e67da"
+  },
+  {
+    "file": "knowledge/经济与投资.md",
+    "sha256": "641d1b20da3b2983cd0f02bfd6af00a2d251e9f32d8ddd375c7d3bba6946d186"
+  },
+  {
+    "file": "knowledge/统计语言模型.md",
+    "sha256": "f22afece6736bcb86ad3b934e899c1e8300b6c058bd177b28a241f23cc3ef850"
+  },
+  {
+    "file": "knowledge/语言与文化.md",
+    "sha256": "99ad2278075eee8dbbda9137e20a28796879e0c203cc2bbfd0c85b03da67bb5f"
+  },
+  {
+    "file": "knowledge/财务报表基础.md",
+    "sha256": "9c65372e11170c72e426b7eb9bcdb1d082653d8c03714c1128701e1119132594"
+  },
+  {
+    "file": "knowledge/边际回报递减与文明崩溃.md",
+    "sha256": "3dc2bfb52cf2c7ef821f65aa6445b2f6b55b58eeecb214acdb2c6c6cd7566f69"
+  },
+  {
+    "file": "knowledge/进化稳定策略.md",
+    "sha256": "530c84d85a8230b107cd4316f331c50d369b0af652ca72ab1f41857e1b0a95b6"
+  },
+  {
+    "file": "knowledge/饭否文化与社区.md",
+    "sha256": "5f0a8db850fc1abea4ecb383fffd01cbc00dad969f399185fce502cd95dbd79f"
+  },
+  {
+    "file": "life/其他观察.md",
+    "sha256": "c113e2f1ff2a00548a85e7556998b4a2dbc4a24e91a6b5b507548c5bb2e7b655"
+  },
+  {
+    "file": "life/生活与饮食.md",
+    "sha256": "3a0d7b4c86f869b27cbaab582116af6a984971e0c5b3bda1d3ddf4aceaca17a3"
+  },
+  {
+    "file": "patterns/历史类比思维.md",
+    "sha256": "3a32ec7c7e684222dfa8939fe8b348a31624acf05d4fce6def49bf393d112e4f"
+  },
+  {
+    "file": "people/俞军.md",
+    "sha256": "b26ba050519a579dc1ed7401791607eb816cfb2ac3b5a6ee789c65bc19b49b6d"
+  },
+  {
+    "file": "people/刘炽平.md",
+    "sha256": "2c24a0c21ae3e57f5f029403868cc21b027a8d61dfd2f4c3776db47f2dfdb863"
+  },
+  {
+    "file": "people/安迪·格鲁夫.md",
+    "sha256": "7f8c5a6b6ba83fe968363b0610c85af22177f4475d798062558c0fd9c6203bb0"
+  },
+  {
+    "file": "people/巴菲特.md",
+    "sha256": "b5f1a697001299f26aeedee5a43b4d28fd4cf6911dbac954fdb197584bd8e022"
+  },
+  {
+    "file": "people/张一鸣.md",
+    "sha256": "fd7c644bb70f5384c96354afa3318c9d41ea739b270f5345191a0e3b3bca612a"
+  },
+  {
+    "file": "people/张小龙.md",
+    "sha256": "2519d55589390db9d44d19cdcabe86672841269ce826f245e32fe502edee70e8"
+  },
+  {
+    "file": "people/本杰明·格雷厄姆.md",
+    "sha256": "8e36bcdcfe1e8a8c8add017396de50b049211f2377b76aef384adbc7ed5a9618"
+  },
+  {
+    "file": "people/杰夫·贝佐斯.md",
+    "sha256": "0e04d01e45a1ef481ce7b11a3779be14b1f695502fddca7edc95b0fb5c65b638"
+  },
+  {
+    "file": "people/查理·芒格.md",
+    "sha256": "a7bc73e449c2ed372c4980d46bf1a7eff5136ddf9161c0697aacddcc8b8c4e06"
+  },
+  {
+    "file": "people/段永平.md",
+    "sha256": "e9971ade610809c09b33f83b4e2102ad6a3486d4f11573cb28debcc652c5c16a"
+  },
+  {
+    "file": "people/王兴.md",
+    "sha256": "c51962ab86c004f364ec493b0a734039135e73d484a33ee60a51a5b13f8f8d75"
+  },
+  {
+    "file": "people/王慧文.md",
+    "sha256": "51cf96bbfe7aa76d6223e0897cd4fb519be87502e319a1a6c831599a292c4587"
+  },
+  {
+    "file": "people/理查德·费曼.md",
+    "sha256": "209a4f6c095fc7c8e28110abef1d39fde0b8d0f8ccbeb9eb58f74f4e5044d1f7"
+  },
+  {
+    "file": "people/维特根斯坦.md",
+    "sha256": "98c6306f5313f06ce54d555a8af7ee2097983517df114a385482db1d50a4f19f"
+  },
+  {
+    "file": "people/萨姆·沃尔顿.md",
+    "sha256": "d9b1f106c94678833b2c1b21902e11cba9ec8b96d9124e02439848e8b97c0aaf"
+  },
+  {
+    "file": "people/马化腾.md",
+    "sha256": "370248ceeda5939cfe8725d8046aeb261dd2f57cdee270f97b2cb7165bbcf39e"
+  },
+  {
+    "file": "people/黄峥.md",
+    "sha256": "76afdcd529c0ae9cc7c34c1fba98c459d334b817f8cabb06733e9b2e09a5bea2"
+  },
+  {
+    "file": "philosophies/产品与算法思维.md",
+    "sha256": "285546341b44af7799ea0ab878cd3b52ff0d9789737e88a1fbff3e6c6a759762"
+  },
+  {
+    "file": "philosophies/产品思维.md",
+    "sha256": "a70bdba7d5334fde04056bb4dd21645d9c90c5b67f97183aa1cd597a2c3e7442"
+  },
+  {
+    "file": "philosophies/价值投资.md",
+    "sha256": "cfe190507fa34c06f61529b4bf85eb26b015095d6bf79c775f93cdae3e37c395"
+  },
+  {
+    "file": "philosophies/供需关系与产品设计.md",
+    "sha256": "c34d315b2184b17eb5e75c75dca65414606d00c6b765f40953c5c4d32966c6f7"
+  },
+  {
+    "file": "philosophies/俞军产品方法论.md",
+    "sha256": "2c3cc4819bd95f2279a0e5bf8970a448db91fc3b10524380f2fa33f7377e3bf5"
+  },
+  {
+    "file": "philosophies/信息联结论.md",
+    "sha256": "ab03f6e81c485ff0a4393bb7b416ab128e118e18b54b117cbbd4579ee4c11e39"
+  },
+  {
+    "file": "philosophies/创业与商业.md",
+    "sha256": "956caf2b248ba975847815b094cdb1d2c382c8e7fee07d727ce95f3ab7926758"
+  },
+  {
+    "file": "philosophies/别让我思考原则.md",
+    "sha256": "a2c20cc11e47702288433e0821e678de2f2cdea22de3e0dec173953dfc1399e5"
+  },
+  {
+    "file": "philosophies/吴军产品观.md",
+    "sha256": "3129857d1a615e8c5c93f5de84122f02a3e9030e76dba4531c8e5cb8ed1493c0"
+  },
+  {
+    "file": "philosophies/吴军创业观.md",
+    "sha256": "78357f0763e7e88d5c1b6562132f09cd4e34057f4fb85858b1bd0c04dc8ff117"
+  },
+  {
+    "file": "philosophies/吴军投资观.md",
+    "sha256": "2b4e7ce0c7a8c3f98d5970957251769720592f869a51446cdd81685a9d3f4d5b"
+  },
+  {
+    "file": "philosophies/哲学与认知.md",
+    "sha256": "664321bc971f44a9dbb544534a0dea9824145e0d0d37988c604172ff3d49be4b"
+  },
+  {
+    "file": "philosophies/基因视角.md",
+    "sha256": "7094f8af7970f15486f1c3b2a68dd8cea398447277e22e7e50f6eaa7961eaca8"
+  },
+  {
+    "file": "philosophies/媒介即认识论.md",
+    "sha256": "056a0b764c57093fcb0a4a20dc16ed28d4f67657b6108b30e28da17b403b505a"
+  },
+  {
+    "file": "philosophies/学习型组织.md",
+    "sha256": "5f1567fbe460572bc522a7bceff8262468f82fe16402da707515e5811bb3828e"
+  },
+  {
+    "file": "philosophies/安全圈领导哲学.md",
+    "sha256": "dd9020ad988b7de89fdefdaeaf53fdfdbdb022734e38d088299e5277bc694876"
+  },
+  {
+    "file": "philosophies/客户至上与长期主义.md",
+    "sha256": "2d99e51e626a79aef0892aceeddd419a21f608fb0fc925e8196f14e4f6837384"
+  },
+  {
+    "file": "philosophies/微信产品哲学.md",
+    "sha256": "0848cd55c876255ea14a5744d19958fe9295b45f75b6d8ad012432f5db61ba2c"
+  },
+  {
+    "file": "philosophies/战略思维.md",
+    "sha256": "0a5cec57ad42681d2f2724b9d1b7df7dd35cf6e0359f1a31e196a0563c720907"
+  },
+  {
+    "file": "philosophies/段永平投资哲学.md",
+    "sha256": "18f51374ae3b8b5d8bc47be12852e980d6922680a837a0d2445973b8c4eb69a4"
+  },
+  {
+    "file": "philosophies/王慧文产品课.md",
+    "sha256": "19cd294f7a36936e9d0348dd6cad2e9971d6cf123ea7b05ca012c7853629ef7d"
+  },
+  {
+    "file": "philosophies/用户价值模型.md",
+    "sha256": "156509bfe1bcbcc9cf56965571490b23bee137a2f66d2209edb2ac90589d9257"
+  },
+  {
+    "file": "philosophies/维特根斯坦哲学.md",
+    "sha256": "0fdc69520a10dbb44e4446e12de33e525ce8fb075ea0d0a45cf6b376aa9b867d"
+  },
+  {
+    "file": "philosophies/费曼学习法.md",
+    "sha256": "d458f73dcb43c07183f43948d95cc1767256f1eb2b5a9ed61803a0d8913d4044"
+  },
+  {
+    "file": "philosophies/逻辑思维框架.md",
+    "sha256": "d75172ede2e446ba7a8a0b76bc946409b8ffdaf4f5af6384517666782cc408c5"
+  },
+  {
+    "file": "philosophies/金字塔原理.md",
+    "sha256": "7ea3983151c947de4e9c09bcf27f34273cf62e37352b6c6e45a09502f94d0b98"
+  },
+  {
+    "file": "projects/海内.md",
+    "sha256": "8aa08b95738b16a158ca5ba2a760a961273272d9614725a010c10a89895b2599"
+  },
+  {
+    "file": "reading/AI驱动的领导力.md",
+    "sha256": "f9140939c0a4ebaf97169febe9ca03f6c2f4258d84cb9275eaba5bc077122fe9"
+  },
+  {
+    "file": "reading/github精选项目.md",
+    "sha256": "7d353403b59597ea5300d7e27ae065fc8eaad9b5e87353439ad3b327a365f108"
+  },
+  {
+    "file": "reading/一网打尽.md",
+    "sha256": "5cc430cc71ec48fecbf926dceb6dea2645105de66739539bcd66b4a3cc663798"
+  },
+  {
+    "file": "reading/亚马逊逆向工作法.md",
+    "sha256": "42a1b1b6c11affd85b6d263edcc6a54eaed95b15cdee16a951506bb01b92a556"
+  },
+  {
+    "file": "reading/全球通史-章节笔记.md",
+    "sha256": "deeb7c9fc45d446f92b4c44b06ec3d7ce8ce42e4725578df951b83db34f5ef33"
+  },
+  {
+    "file": "reading/全球通史.md",
+    "sha256": "52ee4cf7a083b03da95d5f8ec300ee272fc50f5d396a954e71fdec7ed2d20418"
+  },
+  {
+    "file": "reading/创新者的窘境.md",
+    "sha256": "35d2b9a616d28895559a8ea6163c0c0e6982683777ee6a4f29960312f0ed9ee4"
+  },
+  {
+    "file": "reading/动手学深度学习.md",
+    "sha256": "f69e75a6425872cf6d00bed204b38cd7641e6252efb2efe42fef3cf8ec1c32cb"
+  },
+  {
+    "file": "reading/复杂社会的崩溃.md",
+    "sha256": "78469873d4be447af05d3d330da3efde3f588bdc158460cb82812187abaccefc"
+  },
+  {
+    "file": "reading/奇点临近.md",
+    "sha256": "44538c45f34f347f5e304e0d33a86e5ea31bacdb3ad7bce4295b2251e50dd3ae"
+  },
+  {
+    "file": "reading/好战略坏战略.md",
+    "sha256": "9488e79e634cd1194928dad9963452a0d92abade137e8f564635b9f6d29a7aef"
+  },
+  {
+    "file": "reading/如何学习.md",
+    "sha256": "06eac86dc1eaaf1b6fd7a6cfdc29c301898b24b68b2ecc37394f75ceb8a40267"
+  },
+  {
+    "file": "reading/娱乐至死.md",
+    "sha256": "a609af9e8e39654d1aa8f1a447e3dd7171006b336a35eceeb37f74f8a57e0fcf"
+  },
+  {
+    "file": "reading/学会提问.md",
+    "sha256": "c39a04a5a9aec5b33a7b46bad7272f495d5481ec47acf0a7b21794f2687e3c69"
+  },
+  {
+    "file": "reading/富甲美国.md",
+    "sha256": "8000b6a02e1697ab5ea950d3140110ed506a7a97eb799a3c827ed82ad7fefdf2"
+  },
+  {
+    "file": "reading/必然.md",
+    "sha256": "5fc6cd2f0e14b888ecec3018014b6e9ce5ad1752bf3345fb4f8ecb9b6f19acf5"
+  },
+  {
+    "file": "reading/数学之美.md",
+    "sha256": "5e11d3ab675e50e641f0151fd2daec7985065a361fcbf78c3e409d2be5588c81"
+  },
+  {
+    "file": "reading/智人之上.md",
+    "sha256": "43c177021d1429c2ad64b8e00b33fa66311b304308c5fca6325386f21332d750"
+  },
+  {
+    "file": "reading/格鲁夫给经理人的第一课.md",
+    "sha256": "efc5f6325fdb6c299ffe5496c8dbb151cd968ecc8c7bb3a711220bc51210daf4"
+  },
+  {
+    "file": "reading/点石成金.md",
+    "sha256": "c40c45328d8c5c0f408fc1dc5cfc6c102b89b595461d9f3229db4f4a77f1a881"
+  },
+  {
+    "file": "reading/燃烧的远征.md",
+    "sha256": "0bcc2971b04fd948a8f94649b60e40944fca72d7ef5db25274905b3976696589"
+  },
+  {
+    "file": "reading/穷查理宝典.md",
+    "sha256": "66f1eb3de3bd6e999982b8685eb1a6167d0d6ca7afed79838072e40ca2e65504"
+  },
+  {
+    "file": "reading/第五项修炼.md",
+    "sha256": "c971c609c54fe9f1f5f927d6d6e1d5f9ee35366dd7485939e81c6f759038f11c"
+  },
+  {
+    "file": "reading/腾讯传.md",
+    "sha256": "113cdbfbc0476f0fbc909320824f7dd165ad11f20abdaa58a877ac5865eea10a"
+  },
+  {
+    "file": "reading/自私的基因.md",
+    "sha256": "dcebbc3854d34d93e271a781a6b5dcba7ed4e552e605af1c66cbe4594cd71380"
+  },
+  {
+    "file": "reading/见识.md",
+    "sha256": "fccbdd9f5f8f7912cfda09af5b2bf9bfc22ed1a6c237ae56465fb4b8756da96c"
+  },
+  {
+    "file": "reading/赢.md",
+    "sha256": "23adb23fe0813aa574104bb41eea66743c90c1bc105ad107a205f23888e64328"
+  },
+  {
+    "file": "reading/阅读与书单.md",
+    "sha256": "a7eac6291d16133a388f90319ec965c88f5548ea284263e8194c5aad43acbffb"
+  },
+  {
+    "file": "reading/零售的哲学.md",
+    "sha256": "ca3f1fb1f2a58d611e448592117abd9903d2f34e978333179191427c7538900d"
+  },
+  {
+    "file": "reading/领导最后吃饭.md",
+    "sha256": "ae62dc31eddbb7d0a3c2706ecf073ee7646f5e952b0389826fca90489112bf43"
+  },
+  {
+    "file": "techniques/20-70-10人才梯队管理.md",
+    "sha256": "6c7bf0367cdbc9a79ceeed74c1e563c3ef4652fb7353ddc67cb1d2dcd28db6b8"
+  },
+  {
+    "file": "techniques/4E1P招聘框架.md",
+    "sha256": "ff95b039ea006303d0b22699ad49ab8858ccc9b8724ec5f22bbe1ceb013535db"
+  },
+  {
+    "file": "techniques/AI思维伙伴框架.md",
+    "sha256": "abbdbd17b21e65ae89ef343902981ca6b0681e7b60a58596be46463dfaef2845"
+  },
+  {
+    "file": "techniques/Agent能力体系.md",
+    "sha256": "70bc604e16b1137bcca27a9179b223f592eed87fe33e7ec92f290b30baf5eb8d"
+  },
+  {
+    "file": "techniques/Cordis插件架构.md",
+    "sha256": "39b64c0a78e00c46469c3da1081fc3ff68f588095ddf4230e65feadea333933a"
+  },
+  {
+    "file": "techniques/OKR.md",
+    "sha256": "cf6a03a389929b0cb028be0e27ff47937c5cab9e71799e185fb00bf16e3b9745"
+  },
+  {
+    "file": "techniques/产品分层框架.md",
+    "sha256": "0602355bc885e31f351537936143cc7261dcf9af35dc7eb137256f3d41d2bd1d"
+  },
+  {
+    "file": "techniques/价值链能力定位.md",
+    "sha256": "ef6584611d88c34ab4a6588b22c425b44a61b872e1f20012e7721841bc62a5ff"
+  },
+  {
+    "file": "techniques/信息网络政治学.md",
+    "sha256": "f048035125c2f979e9aaef9e1ce1a94375c05824e2c2b0f5cdb9757d7189bff1"
+  },
+  {
+    "file": "techniques/写作结构技术.md",
+    "sha256": "15683f82efb605f5d1d3aa4c21b3b47823b42820375600eb871edd42753b2b66"
+  },
+  {
+    "file": "techniques/分析阅读方法.md",
+    "sha256": "f70df36a72c508df3da51e8fc43c756a5c6118507fdd6180fb0271230b9d4949"
+  },
+  {
+    "file": "techniques/协同过滤算法.md",
+    "sha256": "f17d25821cf4c2fc317daf105bcc169ba9998b4ce30501084b07eb3dc747e84f"
+  },
+  {
+    "file": "techniques/可用性测试.md",
+    "sha256": "16521e549f5003358458e7db8ede7cd700ec15a53f9040c23b7ab001a182447a"
+  },
+  {
+    "file": "techniques/吴军沟通方法论.md",
+    "sha256": "4edf5ad096869c0b2963347c3205ecc19f0d68beaf2203ed79e44057220e047c"
+  },
+  {
+    "file": "techniques/吴军职场方法论.md",
+    "sha256": "6852c5b299ecd232bd0beceea2500856c421c7c3e2b267797673dd22ec156061"
+  },
+  {
+    "file": "techniques/学习科学方法论.md",
+    "sha256": "00f4f106732fc30653648eb4f9d8b0ede41f458f898a4fc1240038239a7a7628"
+  },
+  {
+    "file": "techniques/投入类指标与业务回顾.md",
+    "sha256": "6b99ae08f219c2348bd0921a33aca2c03c4d843a30639b1da45284815d66a741"
+  },
+  {
+    "file": "techniques/拒绝伪工作.md",
+    "sha256": "c07d94903a8e3d9d7d2dc78dc0398966d50d8b5eead04424a48db726e2a7c3ec"
+  },
+  {
+    "file": "techniques/推荐系统工程实践.md",
+    "sha256": "a59e9fd8381136e4551a34dddc2074629c73d63ed396ba314f94755fadeaa559"
+  },
+  {
+    "file": "techniques/沃尔玛经营哲学.md",
+    "sha256": "fd20e89b754fae9eeabcc876d8599fad3b4e235af06ae482237f42bc38e6b234"
+  },
+  {
+    "file": "techniques/用户反馈闭环.md",
+    "sha256": "5df0dd9a21ad1cc31182a7338eaeb1eeb8ba5a863f9c64a240bcb8db1b3ee98e"
+  },
+  {
+    "file": "techniques/系统思考.md",
+    "sha256": "f73db48f1a971168fec1d5199781c0d5d65ed80c40399860530b3fd414b28124"
+  },
+  {
+    "file": "techniques/腾讯经营判断与产品方法.md",
+    "sha256": "115965b0f63939fa98250d217bf3acdcab20f955edc1ee48696eb76bf00d1e25"
+  },
+  {
+    "file": "techniques/评分预测与模型融合.md",
+    "sha256": "c6c4486b8f3badf80091632b6c9e096ebe34107f5e5c76164f5a82df5578744c"
+  },
+  {
+    "file": "techniques/财务报表分析框架.md",
+    "sha256": "6a91b22ee85e59fc06ce716135eb4681d87590a2daf5c251e44f7063b00249e7"
+  },
+  {
+    "file": "techniques/逆向工作法.md",
+    "sha256": "59c73ecb85b9bd306055a8dc42845801a5d49afc5794599a980f979e3e3b62dc"
+  },
+  {
+    "file": "techniques/高产出管理.md",
+    "sha256": "f06de27d000c5354705936ab66cac3fc572e9aa27ceec581e110aa7ea9241be8"
+  }
+]

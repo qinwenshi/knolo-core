@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>读书知识库 · 语义搜索</title>
+</head>
+<body>
+  <main>
+    <header><span class="brand">KNOLO / READING</span><span class="badge">浏览器本地运行</span></header>
+    <section class="intro">
+      <div class="eyebrow">个人知识库</div>
+      <h1>从读过的内容里找答案</h1>
+      <p>用自然语言搜索读书摘抄和人物百科，直接查看相关原文。</p>
+    </section>
+    <form id="search-form">
+      <label for="question">搜索问题</label>
+      <div class="input-row"><input id="question" placeholder="例如：王兴如何看待用户价值？" autocomplete="off" required><button id="submit" disabled>搜索</button></div>
+    </form>
+    <div class="examples"><span>试试这些问题</span>
+      <button type="button" data-query="王兴的方法论">王兴的方法论</button>
+      <button type="button" data-query="如何判断一个产品是否真正解决用户问题">产品与用户价值</button>
+      <button type="button" data-query="亚马逊如何设计自主团队">亚马逊的团队设计</button>
+    </div>
+    <div id="status" role="status">正在准备浏览器模型…</div>
+    <section id="results" aria-live="polite"></section>
+    <footer> BGE-M3 · WebAssembly · 本地向量检索 <a href="/evaluation-report.html">查看检索评测报告</a></footer>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "knolo-wasm-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "prepare:assets": "sh prepare-assets.sh"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "vite": "^6.4.6"
+  }
+}
