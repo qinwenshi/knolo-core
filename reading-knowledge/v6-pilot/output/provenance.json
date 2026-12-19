@@ -1,0 +1,29 @@
+{
+  "originalStateRoot": "sha256-5cddcc7fac0e9229d41d4755de76ecaf0e9adf9163c1b933acccdd03881e1f72",
+  "originalObjectId": "sha256-bd05860f2c5fcee8862fb63ff0fa0245611dd65f0bba0df699451fc4adf0fb69",
+  "docId": "content/philosophies/产品思维.md",
+  "offsetUnit": "UTF-16 code units",
+  "excerpts": {
+    "value": {
+      "objectId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+      "source": "content/philosophies/产品思维.md",
+      "heading": "有用优先于好用",
+      "start": 1140,
+      "end": 1312
+    },
+    "boundary": {
+      "objectId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+      "source": "content/philosophies/产品思维.md",
+      "heading": "有用优先于好用",
+      "start": 1314,
+      "end": 1410
+    },
+    "repeat": {
+      "objectId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+      "source": "content/philosophies/产品思维.md",
+      "heading": "\"不贰过\"原则",
+      "start": 945,
+      "end": 1126
+    }
+  }
+}

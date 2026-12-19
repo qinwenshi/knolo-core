@@ -1,0 +1,1835 @@
+[
+  {
+    "id": "value",
+    "question": "王兴如何看待产品的用户价值和易用性？",
+    "plan": {
+      "version": 1,
+      "anchor": {
+        "mode": "supplied",
+        "witness": [
+          {
+            "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+          }
+        ]
+      },
+      "frontierMap": {
+        "supports": "F_S",
+        "qualifies": "F_Q",
+        "applies": "F_S",
+        "opposes": "F_O"
+      },
+      "depth": 2,
+      "cardinalityBound": 8,
+      "coverageMode": "requirements",
+      "requirements": {
+        "F_S": [
+          "user-value"
+        ],
+        "F_O": [],
+        "F_Q": [
+          "usability-boundary"
+        ],
+        "F_T": [],
+        "F_A": []
+      },
+      "floors": {
+        "F_S": "1",
+        "F_O": "0",
+        "F_Q": "1",
+        "F_T": "0",
+        "F_A": "0"
+      },
+      "profile": "minimum-cover",
+      "asOf": "2026-12-19",
+      "minAuthority": null,
+      "bounds": {
+        "maxAnchorNodes": 8,
+        "maxClosureNodes": 32,
+        "maxClosureEdges": 32,
+        "maxFrontierEvidence": 8,
+        "maxRequirementsPerFrontier": 4,
+        "maxEvidenceBindings": 8,
+        "maxCoverVisits": 1000
+      },
+      "lexical": null
+    },
+    "kar": {
+      "experimental": true,
+      "api": "experimental",
+      "version": "kar-1-research-1",
+      "status": "SATISFIED",
+      "code": null,
+      "proposition": "王兴如何看待产品的用户价值和易用性？",
+      "plan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "user-value"
+          ],
+          "F_O": [],
+          "F_Q": [
+            "usability-boundary"
+          ],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "0",
+          "F_Q": "1",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      },
+      "image": {
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+        "objectRoot": "sha256-aa8535086053090b059a1bbf24907895bc9eadfaa587bdc4295b1d89e2e8880e",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea"
+      },
+      "frontiers": {
+        "F_S": [
+          "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+        ],
+        "F_O": [],
+        "F_Q": [
+          "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+        ],
+        "F_T": [],
+        "F_A": []
+      },
+      "selectedEvidence": [
+        {
+          "id": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "frontiers": [
+            "F_Q"
+          ],
+          "text": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。",
+          "source": "content/philosophies/产品思维.md#boundary",
+          "metadata": {
+            "kind": "chunk",
+            "meta": {
+              "endUtf16": "1410",
+              "heading": "有用优先于好用",
+              "originObjectId": "sha256-bd05860f2c5fcee8862fb63ff0fa0245611dd65f0bba0df699451fc4adf0fb69",
+              "source": "content/philosophies/产品思维.md#boundary",
+              "startUtf16": "1314"
+            }
+          }
+        },
+        {
+          "id": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "frontiers": [
+            "F_S"
+          ],
+          "text": "王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。",
+          "source": "content/philosophies/产品思维.md#value",
+          "metadata": {
+            "kind": "chunk",
+            "meta": {
+              "endUtf16": "1312",
+              "heading": "有用优先于好用",
+              "originObjectId": "sha256-bd05860f2c5fcee8862fb63ff0fa0245611dd65f0bba0df699451fc4adf0fb69",
+              "source": "content/philosophies/产品思维.md#value",
+              "startUtf16": "1140"
+            }
+          }
+        }
+      ],
+      "witnesses": [
+        {
+          "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "frontier": "F_Q",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+              "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+              "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+              "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+            }
+          ]
+        }
+      ],
+      "certificate": {
+        "version": "kar-1-research-1",
+        "status": "SATISFIED",
+        "evidenceIds": [
+          "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+        ],
+        "choices": [
+          {
+            "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "frontiers": [
+              "F_Q"
+            ]
+          },
+          {
+            "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "frontiers": [
+              "F_S"
+            ]
+          }
+        ],
+        "frontiers": {
+          "F_S": [
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+          ],
+          "F_O": [],
+          "F_Q": [
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "F_T": [],
+          "F_A": []
+        },
+        "witnesses": [
+          {
+            "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "frontier": "F_Q",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+                "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+                "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+                "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+              }
+            ]
+          }
+        ],
+        "decision": {
+          "status": "SATISFIED",
+          "profile": "minimum-cover",
+          "cardinality": 2,
+          "coverage": {
+            "F_S": {
+              "covered": 1,
+              "required": 1
+            },
+            "F_O": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_Q": {
+              "covered": 1,
+              "required": 1
+            },
+            "F_T": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_A": {
+              "covered": 0,
+              "required": 0
+            }
+          }
+        },
+        "roots": {
+          "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+          "semanticRoot": "sha256-a3fc907eccb4a97f1c893f25054f37d905f31d099cd3b41769ea1d3f4b84ef43",
+          "queryRoot": "sha256-396d1469c47427a179fa58c14912dcbf23698353b5dadb5825edc86609463bcb",
+          "planRoot": "sha256-259af452e8578602cfc11ca1479f1c671d77f47be22c2e08403f4d7e83e52660",
+          "anchorRoot": "sha256-0f38442ea661d9f996490573d1045ff175cb80351f03a6235eb237b44eeab302",
+          "frontierRoot": "sha256-9e207c5445a8ebc81e2b98b1188681acf3406ba47492139ca97996957d7d5154",
+          "frontierWitnessRoot": "sha256-c867eb2ac496bd4644d7525ca97b4d6a36bf7794c519b46b860641bfb4fd5a80",
+          "evidenceSetRoot": "sha256-c7cbda27cd7d67d19a2d629bf9e490a04dff2402f5a2d745f3ce8c6267f69e6b",
+          "decisionRoot": "sha256-d585149a4f1e4d2000ea0012eef02125220e33d0bdf31ff0112d6503435898bf",
+          "karRoot": "sha256-c3bc149d797811266870661e6607d5aef21c2ba2466654f427838c7a232f9c8c"
+        }
+      }
+    },
+    "karVerification": {
+      "ok": true,
+      "code": "VERIFIED",
+      "reason": "",
+      "status": "SATISFIED"
+    },
+    "trace": {
+      "format": "knolo-cortex-trace-1",
+      "question": "王兴如何看待产品的用户价值和易用性？",
+      "questionDigest": "sha256-396d1469c47427a179fa58c14912dcbf23698353b5dadb5825edc86609463bcb",
+      "image": {
+        "kind": "v5-image",
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e"
+      },
+      "policy": {
+        "maxRounds": 1,
+        "maxCandidatesPerRound": 8,
+        "maxEvidenceInAnswer": 8,
+        "requireCitations": true,
+        "allowSemanticRerank": false,
+        "allowAbstain": true
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "query": "王兴如何看待产品的用户价值和易用性？",
+          "normalizedQuery": "王兴如何看待产品的用户价值和易用性",
+          "lexicalHitIds": [
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd"
+          ],
+          "selectedIds": [
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd"
+          ],
+          "rejected": [],
+          "reason": "lexical-rank",
+          "queryReceipt": {
+            "kind": "host-retriever",
+            "retrieverRoot": "sha256-817ac93d039afe92beb62ac73d7b62dbff7fa63beaf0fdc54408f648d8aee6a6",
+            "normalizedQuery": "王兴如何看待产品的用户价值和易用性"
+          }
+        }
+      ],
+      "selectedEvidence": [
+        {
+          "id": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "score": 4,
+          "excerpt": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。",
+          "sourceDigest": "sha256-871ddd1ccbfb495efe50154e8d37c81a9e01a81424403bdaaf16bd88e16d4014",
+          "source": "content/philosophies/产品思维.md#boundary"
+        },
+        {
+          "id": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "score": 4,
+          "excerpt": "王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。",
+          "sourceDigest": "sha256-df95daad9e039def988e88933e2faa87c41c49fb604aae19312cdd0307ee9532",
+          "source": "content/philosophies/产品思维.md#value"
+        },
+        {
+          "id": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "score": 3,
+          "excerpt": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。",
+          "sourceDigest": "sha256-a1897ab28c332c7aef1d93feb48b67517d663c54c253c7fbee2ddb1cb1e3cadd",
+          "source": "content/philosophies/产品思维.md#repeat"
+        }
+      ],
+      "answer": {
+        "status": "ANSWERED",
+        "text": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。\n\n王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。",
+        "claims": [
+          {
+            "text": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。",
+            "evidenceIds": [
+              "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+            ]
+          },
+          {
+            "text": "王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。",
+            "evidenceIds": [
+              "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "excerpt": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。"
+          },
+          {
+            "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "excerpt": "王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。"
+          }
+        ],
+        "gaps": []
+      },
+      "receipt": {
+        "traceRoot": "sha256-3060fc37a11fee5f9a329a8ba53f327d67493782fa27b523e28c3ed998060e3b",
+        "answerRoot": "sha256-890999ec2aba9c64117a0de730a12ad235ac56f82bd98e4cbcfcf98ff5fb3de7",
+        "evidenceRoot": "sha256-f8fe3eafa7d0c7b0fb8b7c3ee6c45603e06fd24c52d1df9bd008257fb26f3f93"
+      },
+      "karEvaluations": [
+        {
+          "proposition": "王兴如何看待产品的用户价值和易用性？",
+          "status": "SATISFIED",
+          "karRoot": "sha256-c3bc149d797811266870661e6607d5aef21c2ba2466654f427838c7a232f9c8c",
+          "evidenceSetRoot": "sha256-c7cbda27cd7d67d19a2d629bf9e490a04dff2402f5a2d745f3ce8c6267f69e6b",
+          "planDigest": "sha256-259af452e8578602cfc11ca1479f1c671d77f47be22c2e08403f4d7e83e52660"
+        }
+      ],
+      "karPlan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "user-value"
+          ],
+          "F_O": [],
+          "F_Q": [
+            "usability-boundary"
+          ],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "0",
+          "F_Q": "1",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      }
+    },
+    "cortexVerification": {
+      "ok": true,
+      "traceRoot": "sha256-3060fc37a11fee5f9a329a8ba53f327d67493782fa27b523e28c3ed998060e3b",
+      "answerRoot": "sha256-890999ec2aba9c64117a0de730a12ad235ac56f82bd98e4cbcfcf98ff5fb3de7",
+      "evidenceRoot": "sha256-f8fe3eafa7d0c7b0fb8b7c3ee6c45603e06fd24c52d1df9bd008257fb26f3f93"
+    }
+  },
+  {
+    "id": "repeat",
+    "question": "王兴为什么强调产品不贰过？",
+    "plan": {
+      "version": 1,
+      "anchor": {
+        "mode": "supplied",
+        "witness": [
+          {
+            "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+          }
+        ]
+      },
+      "frontierMap": {
+        "supports": "F_S",
+        "qualifies": "F_Q",
+        "applies": "F_S",
+        "opposes": "F_O"
+      },
+      "depth": 2,
+      "cardinalityBound": 8,
+      "coverageMode": "requirements",
+      "requirements": {
+        "F_S": [
+          "avoid-repeat"
+        ],
+        "F_O": [],
+        "F_Q": [],
+        "F_T": [],
+        "F_A": []
+      },
+      "floors": {
+        "F_S": "1",
+        "F_O": "0",
+        "F_Q": "0",
+        "F_T": "0",
+        "F_A": "0"
+      },
+      "profile": "minimum-cover",
+      "asOf": "2026-12-19",
+      "minAuthority": null,
+      "bounds": {
+        "maxAnchorNodes": 8,
+        "maxClosureNodes": 32,
+        "maxClosureEdges": 32,
+        "maxFrontierEvidence": 8,
+        "maxRequirementsPerFrontier": 4,
+        "maxEvidenceBindings": 8,
+        "maxCoverVisits": 1000
+      },
+      "lexical": null
+    },
+    "kar": {
+      "experimental": true,
+      "api": "experimental",
+      "version": "kar-1-research-1",
+      "status": "SATISFIED",
+      "code": null,
+      "proposition": "王兴为什么强调产品不贰过？",
+      "plan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "avoid-repeat"
+          ],
+          "F_O": [],
+          "F_Q": [],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "0",
+          "F_Q": "0",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      },
+      "image": {
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+        "objectRoot": "sha256-aa8535086053090b059a1bbf24907895bc9eadfaa587bdc4295b1d89e2e8880e",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea"
+      },
+      "frontiers": {
+        "F_S": [
+          "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+        ],
+        "F_O": [],
+        "F_Q": [
+          "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+        ],
+        "F_T": [],
+        "F_A": []
+      },
+      "selectedEvidence": [
+        {
+          "id": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "frontiers": [
+            "F_S"
+          ],
+          "text": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。",
+          "source": "content/philosophies/产品思维.md#repeat",
+          "metadata": {
+            "kind": "chunk",
+            "meta": {
+              "endUtf16": "1126",
+              "heading": "\"不贰过\"原则",
+              "originObjectId": "sha256-bd05860f2c5fcee8862fb63ff0fa0245611dd65f0bba0df699451fc4adf0fb69",
+              "source": "content/philosophies/产品思维.md#repeat",
+              "startUtf16": "945"
+            }
+          }
+        }
+      ],
+      "witnesses": [
+        {
+          "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "frontier": "F_Q",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+              "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+              "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+              "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+            }
+          ]
+        }
+      ],
+      "certificate": {
+        "version": "kar-1-research-1",
+        "status": "SATISFIED",
+        "evidenceIds": [
+          "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd"
+        ],
+        "choices": [
+          {
+            "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "frontiers": [
+              "F_S"
+            ]
+          }
+        ],
+        "frontiers": {
+          "F_S": [
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+          ],
+          "F_O": [],
+          "F_Q": [
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "F_T": [],
+          "F_A": []
+        },
+        "witnesses": [
+          {
+            "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "frontier": "F_Q",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+                "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+                "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+                "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+              }
+            ]
+          }
+        ],
+        "decision": {
+          "status": "SATISFIED",
+          "profile": "minimum-cover",
+          "cardinality": 1,
+          "coverage": {
+            "F_S": {
+              "covered": 1,
+              "required": 1
+            },
+            "F_O": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_Q": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_T": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_A": {
+              "covered": 0,
+              "required": 0
+            }
+          }
+        },
+        "roots": {
+          "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+          "semanticRoot": "sha256-a3fc907eccb4a97f1c893f25054f37d905f31d099cd3b41769ea1d3f4b84ef43",
+          "queryRoot": "sha256-0f4312350734bb81b73634b52cd25130c8cda512f60cf4af25e2f2d6d1884989",
+          "planRoot": "sha256-4223d84825b01929fcec68d0bd8668b20279099a46a370cd353cb9d1d7a98b9e",
+          "anchorRoot": "sha256-0f38442ea661d9f996490573d1045ff175cb80351f03a6235eb237b44eeab302",
+          "frontierRoot": "sha256-9e207c5445a8ebc81e2b98b1188681acf3406ba47492139ca97996957d7d5154",
+          "frontierWitnessRoot": "sha256-c867eb2ac496bd4644d7525ca97b4d6a36bf7794c519b46b860641bfb4fd5a80",
+          "evidenceSetRoot": "sha256-77c6a2910df9552da37d6c5f36b3815537a727c1749b7f4274b066b915ed74f5",
+          "decisionRoot": "sha256-fae61f2297742ed62dd71cf2d4ac2750e866711202318182b797d98dfb0e9810",
+          "karRoot": "sha256-b0b7bee548d2ba7c68b4527659053279aa1607cfa93b0f9d062aeec534fb6e13"
+        }
+      }
+    },
+    "karVerification": {
+      "ok": true,
+      "code": "VERIFIED",
+      "reason": "",
+      "status": "SATISFIED"
+    },
+    "trace": {
+      "format": "knolo-cortex-trace-1",
+      "question": "王兴为什么强调产品不贰过？",
+      "questionDigest": "sha256-0f4312350734bb81b73634b52cd25130c8cda512f60cf4af25e2f2d6d1884989",
+      "image": {
+        "kind": "v5-image",
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e"
+      },
+      "policy": {
+        "maxRounds": 1,
+        "maxCandidatesPerRound": 8,
+        "maxEvidenceInAnswer": 8,
+        "requireCitations": true,
+        "allowSemanticRerank": false,
+        "allowAbstain": true
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "query": "王兴为什么强调产品不贰过？",
+          "normalizedQuery": "王兴为什么强调产品不贰过",
+          "lexicalHitIds": [
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "selectedIds": [
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "rejected": [],
+          "reason": "lexical-rank",
+          "queryReceipt": {
+            "kind": "host-retriever",
+            "retrieverRoot": "sha256-e1f6edc9db244e3721c2fcf58e42b5cfcbb81b0f98627bf04b025b5dcdfdc35b",
+            "normalizedQuery": "王兴为什么强调产品不贰过"
+          }
+        }
+      ],
+      "selectedEvidence": [
+        {
+          "id": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "score": 5,
+          "excerpt": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。",
+          "sourceDigest": "sha256-a1897ab28c332c7aef1d93feb48b67517d663c54c253c7fbee2ddb1cb1e3cadd",
+          "source": "content/philosophies/产品思维.md#repeat"
+        },
+        {
+          "id": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "score": 3,
+          "excerpt": "王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。",
+          "sourceDigest": "sha256-df95daad9e039def988e88933e2faa87c41c49fb604aae19312cdd0307ee9532",
+          "source": "content/philosophies/产品思维.md#value"
+        },
+        {
+          "id": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "score": 1,
+          "excerpt": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。",
+          "sourceDigest": "sha256-871ddd1ccbfb495efe50154e8d37c81a9e01a81424403bdaaf16bd88e16d4014",
+          "source": "content/philosophies/产品思维.md#boundary"
+        }
+      ],
+      "answer": {
+        "status": "ANSWERED",
+        "text": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。",
+        "claims": [
+          {
+            "text": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。",
+            "evidenceIds": [
+              "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "excerpt": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。"
+          }
+        ],
+        "gaps": []
+      },
+      "receipt": {
+        "traceRoot": "sha256-e2b642c364fa69f247bf2b1246e5fc106dfd2c56be012bc26e52be60489452e8",
+        "answerRoot": "sha256-84b5bc4d952cc6169561ecfaa35803fa8f5685c1972d1f313808aafe976edba9",
+        "evidenceRoot": "sha256-9942f0e336a37a121bce79128b03952b6d35da8e30e4022df78217575b3e1604"
+      },
+      "karEvaluations": [
+        {
+          "proposition": "王兴为什么强调产品不贰过？",
+          "status": "SATISFIED",
+          "karRoot": "sha256-b0b7bee548d2ba7c68b4527659053279aa1607cfa93b0f9d062aeec534fb6e13",
+          "evidenceSetRoot": "sha256-77c6a2910df9552da37d6c5f36b3815537a727c1749b7f4274b066b915ed74f5",
+          "planDigest": "sha256-4223d84825b01929fcec68d0bd8668b20279099a46a370cd353cb9d1d7a98b9e"
+        }
+      ],
+      "karPlan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "avoid-repeat"
+          ],
+          "F_O": [],
+          "F_Q": [],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "0",
+          "F_Q": "0",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      }
+    },
+    "cortexVerification": {
+      "ok": true,
+      "traceRoot": "sha256-e2b642c364fa69f247bf2b1246e5fc106dfd2c56be012bc26e52be60489452e8",
+      "answerRoot": "sha256-84b5bc4d952cc6169561ecfaa35803fa8f5685c1972d1f313808aafe976edba9",
+      "evidenceRoot": "sha256-9942f0e336a37a121bce79128b03952b6d35da8e30e4022df78217575b3e1604"
+    }
+  },
+  {
+    "id": "missing",
+    "question": "王兴是否用量化实验验证了这个产品原则？",
+    "plan": {
+      "version": 1,
+      "anchor": {
+        "mode": "supplied",
+        "witness": [
+          {
+            "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+          }
+        ]
+      },
+      "frontierMap": {
+        "supports": "F_S",
+        "qualifies": "F_Q",
+        "applies": "F_S",
+        "opposes": "F_O"
+      },
+      "depth": 2,
+      "cardinalityBound": 8,
+      "coverageMode": "requirements",
+      "requirements": {
+        "F_S": [
+          "quantitative-experiment"
+        ],
+        "F_O": [],
+        "F_Q": [],
+        "F_T": [],
+        "F_A": []
+      },
+      "floors": {
+        "F_S": "1",
+        "F_O": "0",
+        "F_Q": "0",
+        "F_T": "0",
+        "F_A": "0"
+      },
+      "profile": "minimum-cover",
+      "asOf": "2026-12-19",
+      "minAuthority": null,
+      "bounds": {
+        "maxAnchorNodes": 8,
+        "maxClosureNodes": 32,
+        "maxClosureEdges": 32,
+        "maxFrontierEvidence": 8,
+        "maxRequirementsPerFrontier": 4,
+        "maxEvidenceBindings": 8,
+        "maxCoverVisits": 1000
+      },
+      "lexical": null
+    },
+    "kar": {
+      "experimental": true,
+      "api": "experimental",
+      "version": "kar-1-research-1",
+      "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+      "code": null,
+      "proposition": "王兴是否用量化实验验证了这个产品原则？",
+      "plan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "quantitative-experiment"
+          ],
+          "F_O": [],
+          "F_Q": [],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "0",
+          "F_Q": "0",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      },
+      "image": {
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+        "objectRoot": "sha256-aa8535086053090b059a1bbf24907895bc9eadfaa587bdc4295b1d89e2e8880e",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea"
+      },
+      "frontiers": {
+        "F_S": [
+          "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+        ],
+        "F_O": [],
+        "F_Q": [
+          "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+        ],
+        "F_T": [],
+        "F_A": []
+      },
+      "selectedEvidence": [],
+      "witnesses": [
+        {
+          "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "frontier": "F_Q",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+              "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+              "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+              "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+            }
+          ]
+        }
+      ],
+      "certificate": {
+        "version": "kar-1-research-1",
+        "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+        "evidenceIds": [],
+        "choices": [],
+        "frontiers": {
+          "F_S": [
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+          ],
+          "F_O": [],
+          "F_Q": [
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "F_T": [],
+          "F_A": []
+        },
+        "witnesses": [
+          {
+            "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "frontier": "F_Q",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+                "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+                "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+                "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+              }
+            ]
+          }
+        ],
+        "decision": {
+          "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+          "profile": "minimum-cover",
+          "cardinality": 0,
+          "coverage": {
+            "F_S": {
+              "covered": 0,
+              "required": 1
+            },
+            "F_O": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_Q": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_T": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_A": {
+              "covered": 0,
+              "required": 0
+            }
+          }
+        },
+        "roots": {
+          "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+          "semanticRoot": "sha256-a3fc907eccb4a97f1c893f25054f37d905f31d099cd3b41769ea1d3f4b84ef43",
+          "queryRoot": "sha256-61d7eae7045a41e2cc6be3d6aff86ceb89a6a742e07461dff8763b58ff31a1b1",
+          "planRoot": "sha256-7ed49dfea3e475dad74fa9a19f8d7a6aed5344aaf8f1c66823dd9f981cb71b47",
+          "anchorRoot": "sha256-0f38442ea661d9f996490573d1045ff175cb80351f03a6235eb237b44eeab302",
+          "frontierRoot": "sha256-9e207c5445a8ebc81e2b98b1188681acf3406ba47492139ca97996957d7d5154",
+          "frontierWitnessRoot": "sha256-c867eb2ac496bd4644d7525ca97b4d6a36bf7794c519b46b860641bfb4fd5a80",
+          "evidenceSetRoot": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisionRoot": "sha256-cc6969ba7f3634b9200daf0a1cc76183ca23818fa32e09affee667e7b6d59dae",
+          "karRoot": "sha256-d246625cf78b50aefbd0c21ad0321ad759b2fbbc33eb2e2a70582dea1349b8e7"
+        }
+      }
+    },
+    "karVerification": {
+      "ok": true,
+      "code": "VERIFIED",
+      "reason": "",
+      "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS"
+    },
+    "trace": {
+      "format": "knolo-cortex-trace-1",
+      "question": "王兴是否用量化实验验证了这个产品原则？",
+      "questionDigest": "sha256-61d7eae7045a41e2cc6be3d6aff86ceb89a6a742e07461dff8763b58ff31a1b1",
+      "image": {
+        "kind": "v5-image",
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e"
+      },
+      "policy": {
+        "maxRounds": 1,
+        "maxCandidatesPerRound": 8,
+        "maxEvidenceInAnswer": 8,
+        "requireCitations": true,
+        "allowSemanticRerank": false,
+        "allowAbstain": true
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "query": "王兴是否用量化实验验证了这个产品原则？",
+          "normalizedQuery": "王兴是否用量化实验验证了这个产品原则",
+          "lexicalHitIds": [
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "selectedIds": [
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "rejected": [],
+          "reason": "lexical-rank",
+          "queryReceipt": {
+            "kind": "host-retriever",
+            "retrieverRoot": "sha256-05397e7d4c128045932e807b88a4e88ece5ddc4667c434500e16a4bdb4ea2249",
+            "normalizedQuery": "王兴是否用量化实验验证了这个产品原则"
+          }
+        }
+      ],
+      "selectedEvidence": [
+        {
+          "id": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "score": 4,
+          "excerpt": "王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。",
+          "sourceDigest": "sha256-df95daad9e039def988e88933e2faa87c41c49fb604aae19312cdd0307ee9532",
+          "source": "content/philosophies/产品思维.md#value"
+        },
+        {
+          "id": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "score": 3,
+          "excerpt": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。",
+          "sourceDigest": "sha256-a1897ab28c332c7aef1d93feb48b67517d663c54c253c7fbee2ddb1cb1e3cadd",
+          "source": "content/philosophies/产品思维.md#repeat"
+        },
+        {
+          "id": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "score": 1,
+          "excerpt": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。",
+          "sourceDigest": "sha256-871ddd1ccbfb495efe50154e8d37c81a9e01a81424403bdaaf16bd88e16d4014",
+          "source": "content/philosophies/产品思维.md#boundary"
+        }
+      ],
+      "answer": {
+        "status": "PARTIAL",
+        "text": "",
+        "claims": [],
+        "citations": [],
+        "gaps": [
+          {
+            "subquestion": "王兴是否用量化实验验证了这个产品原则？",
+            "reason": "required-evidence-missing"
+          },
+          {
+            "subquestion": "王兴是否用量化实验验证了这个产品原则？",
+            "reason": "UNSATISFIED_EVIDENCE_REQUIREMENTS"
+          }
+        ]
+      },
+      "receipt": {
+        "traceRoot": "sha256-ceceaed0ca059fcd3092bce9da321fe412a38f532a2f246fad8cd8500d0509f9",
+        "answerRoot": "sha256-4dacc971ccd753c98b7afd9dd5aa09c0c9f94bb4c50ec2d14caf7924e815c7c1",
+        "evidenceRoot": "sha256-c547a5808629235f03c9672d76ef49d86836b23cd9375d71913696a57c0e1cc5"
+      },
+      "karEvaluations": [
+        {
+          "proposition": "王兴是否用量化实验验证了这个产品原则？",
+          "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+          "karRoot": "sha256-d246625cf78b50aefbd0c21ad0321ad759b2fbbc33eb2e2a70582dea1349b8e7",
+          "evidenceSetRoot": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "planDigest": "sha256-7ed49dfea3e475dad74fa9a19f8d7a6aed5344aaf8f1c66823dd9f981cb71b47"
+        }
+      ],
+      "karPlan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "quantitative-experiment"
+          ],
+          "F_O": [],
+          "F_Q": [],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "0",
+          "F_Q": "0",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      }
+    },
+    "cortexVerification": {
+      "ok": true,
+      "traceRoot": "sha256-ceceaed0ca059fcd3092bce9da321fe412a38f532a2f246fad8cd8500d0509f9",
+      "answerRoot": "sha256-4dacc971ccd753c98b7afd9dd5aa09c0c9f94bb4c50ec2d14caf7924e815c7c1",
+      "evidenceRoot": "sha256-c547a5808629235f03c9672d76ef49d86836b23cd9375d71913696a57c0e1cc5"
+    }
+  },
+  {
+    "id": "opposition",
+    "question": "有哪些证据表明王兴反对有用优先？",
+    "plan": {
+      "version": 1,
+      "anchor": {
+        "mode": "supplied",
+        "witness": [
+          {
+            "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+          }
+        ]
+      },
+      "frontierMap": {
+        "supports": "F_S",
+        "qualifies": "F_Q",
+        "applies": "F_S",
+        "opposes": "F_O"
+      },
+      "depth": 2,
+      "cardinalityBound": 8,
+      "coverageMode": "requirements",
+      "requirements": {
+        "F_S": [
+          "user-value"
+        ],
+        "F_O": [
+          "counterexample"
+        ],
+        "F_Q": [],
+        "F_T": [],
+        "F_A": []
+      },
+      "floors": {
+        "F_S": "1",
+        "F_O": "1",
+        "F_Q": "0",
+        "F_T": "0",
+        "F_A": "0"
+      },
+      "profile": "minimum-cover",
+      "asOf": "2026-12-19",
+      "minAuthority": null,
+      "bounds": {
+        "maxAnchorNodes": 8,
+        "maxClosureNodes": 32,
+        "maxClosureEdges": 32,
+        "maxFrontierEvidence": 8,
+        "maxRequirementsPerFrontier": 4,
+        "maxEvidenceBindings": 8,
+        "maxCoverVisits": 1000
+      },
+      "lexical": null
+    },
+    "kar": {
+      "experimental": true,
+      "api": "experimental",
+      "version": "kar-1-research-1",
+      "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+      "code": null,
+      "proposition": "有哪些证据表明王兴反对有用优先？",
+      "plan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "user-value"
+          ],
+          "F_O": [
+            "counterexample"
+          ],
+          "F_Q": [],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "1",
+          "F_Q": "0",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      },
+      "image": {
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+        "objectRoot": "sha256-aa8535086053090b059a1bbf24907895bc9eadfaa587bdc4295b1d89e2e8880e",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea"
+      },
+      "frontiers": {
+        "F_S": [
+          "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+        ],
+        "F_O": [],
+        "F_Q": [
+          "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+        ],
+        "F_T": [],
+        "F_A": []
+      },
+      "selectedEvidence": [],
+      "witnesses": [
+        {
+          "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "frontier": "F_Q",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+              "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+              "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+            }
+          ]
+        },
+        {
+          "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "frontier": "F_S",
+          "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+          "path": [
+            {
+              "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            },
+            {
+              "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+              "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+            }
+          ]
+        }
+      ],
+      "certificate": {
+        "version": "kar-1-research-1",
+        "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+        "evidenceIds": [],
+        "choices": [],
+        "frontiers": {
+          "F_S": [
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+          ],
+          "F_O": [],
+          "F_Q": [
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+          ],
+          "F_T": [],
+          "F_A": []
+        },
+        "witnesses": [
+          {
+            "evidenceId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "frontier": "F_Q",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-ae84275648f2fb27214dfc5072a9f78fca015974055a3f31dd31040b56d7c8ff",
+                "node": "sha256-34ae5e6064cff1a8a24028ba2d0ca56331417773a9285892c21b28f6f5f2ce56"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-c60e2bd206c10418dab499de8b01ba57a7f41f04ca354ea7ca452d4fd28a751e",
+                "node": "sha256-630e724a306e25def04d9397bf52a0aac9951e4490fe41e82864585e5d5960c5"
+              }
+            ]
+          },
+          {
+            "evidenceId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "frontier": "F_S",
+            "anchorId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd",
+            "path": [
+              {
+                "node": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+              },
+              {
+                "relation": "sha256-4e0e4a9c4763416276c779cda5951018c2d42b059a0902925b8c90001ab69d2a",
+                "node": "sha256-65d5c4fde9f96fe70a8403a62580591a8a27e3b09cbb8e28ece22f9418178ae6"
+              }
+            ]
+          }
+        ],
+        "decision": {
+          "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+          "profile": "minimum-cover",
+          "cardinality": 0,
+          "coverage": {
+            "F_S": {
+              "covered": 0,
+              "required": 1
+            },
+            "F_O": {
+              "covered": 0,
+              "required": 1
+            },
+            "F_Q": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_T": {
+              "covered": 0,
+              "required": 0
+            },
+            "F_A": {
+              "covered": 0,
+              "required": 0
+            }
+          }
+        },
+        "roots": {
+          "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e",
+          "semanticRoot": "sha256-a3fc907eccb4a97f1c893f25054f37d905f31d099cd3b41769ea1d3f4b84ef43",
+          "queryRoot": "sha256-1aa478a1436f399ec59880603268a41db20ccd700d6180b357b8cab780177cf8",
+          "planRoot": "sha256-42e60467a4379aedc11b41f716ceef3174fd95f509157c38afb8e19128a0f249",
+          "anchorRoot": "sha256-0f38442ea661d9f996490573d1045ff175cb80351f03a6235eb237b44eeab302",
+          "frontierRoot": "sha256-9e207c5445a8ebc81e2b98b1188681acf3406ba47492139ca97996957d7d5154",
+          "frontierWitnessRoot": "sha256-c867eb2ac496bd4644d7525ca97b4d6a36bf7794c519b46b860641bfb4fd5a80",
+          "evidenceSetRoot": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "decisionRoot": "sha256-624d13a2619077903e12c86b6bc02ff938e62eab61350b264cb129040494f0ad",
+          "karRoot": "sha256-5f69552fb8efc632672141935f89f477a1e31157da571effe1bd4d3f48724117"
+        }
+      }
+    },
+    "karVerification": {
+      "ok": true,
+      "code": "VERIFIED",
+      "reason": "",
+      "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS"
+    },
+    "trace": {
+      "format": "knolo-cortex-trace-1",
+      "question": "有哪些证据表明王兴反对有用优先？",
+      "questionDigest": "sha256-1aa478a1436f399ec59880603268a41db20ccd700d6180b357b8cab780177cf8",
+      "image": {
+        "kind": "v5-image",
+        "stateRoot": "sha256-b9e24b53a597b7352afc2e7c4d8ac359397b4e7d975a40f3ea8422a90831d8b7",
+        "commitDigest": "sha256-c737bb6e99d4ea57f19327aaea7e397bebf782b1940a48b88eb4c87c36a821ea",
+        "knowledgeRoot": "sha256-578416804bd05eea2ec2a89349c53123389650beec448cd8d35f3f09fa0ab42e"
+      },
+      "policy": {
+        "maxRounds": 1,
+        "maxCandidatesPerRound": 8,
+        "maxEvidenceInAnswer": 8,
+        "requireCitations": true,
+        "allowSemanticRerank": false,
+        "allowAbstain": true
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "query": "有哪些证据表明王兴反对有用优先？",
+          "normalizedQuery": "有哪些证据表明王兴反对有用优先",
+          "lexicalHitIds": [
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd"
+          ],
+          "selectedIds": [
+            "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+            "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+            "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd"
+          ],
+          "rejected": [],
+          "reason": "lexical-rank",
+          "queryReceipt": {
+            "kind": "host-retriever",
+            "retrieverRoot": "sha256-7f16831a58f5dd08aa1d34766b8733c93625d7f8f47a5ae1fa5a44293656b2ed",
+            "normalizedQuery": "有哪些证据表明王兴反对有用优先"
+          }
+        }
+      ],
+      "selectedEvidence": [
+        {
+          "id": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64",
+          "score": 4,
+          "excerpt": "王兴对产品价值的判断有一个清晰的优先级排序。他在2012年写道：\"一个产品，'有用'比'好用'重要得多。如果是许多人'急用'，那就更好了。\" 他观察到许多产品在用户界面的精致上投入过多，却忽视了核心功能的实际价值。这一原则也反映在他对UME影城网站改版的赞赏上：\"没有一丝一毫的浪费，直切主题，非常清楚访问者想要什么\"（2010-10-17）。",
+          "sourceDigest": "sha256-df95daad9e039def988e88933e2faa87c41c49fb604aae19312cdd0307ee9532",
+          "source": "content/philosophies/产品思维.md#value"
+        },
+        {
+          "id": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95",
+          "score": 3,
+          "excerpt": "他对\"易用\"的期待有边界。引用计算机先驱恩格尔巴特的话：\"如果易用是唯一的需求，那我们大家都还在骑三轮车。\"（2013-07-04）。产品的价值最终来自它能解决的真实问题，而非操作门槛的高低。",
+          "sourceDigest": "sha256-871ddd1ccbfb495efe50154e8d37c81a9e01a81424403bdaaf16bd88e16d4014",
+          "source": "content/philosophies/产品思维.md#boundary"
+        },
+        {
+          "id": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd",
+          "score": 1,
+          "excerpt": "王兴在产品上最看重的质量是\"不贰过\"，即不让用户在同一缺陷处重复受挫。他早在2007年饭否还在初创期时就写下：\"'不贰过'太难了。一个网站要是能做到这一点，一定会迅速成为比youtube还nb还贰的网站。看到因为饭否设计有缺陷，不同用户在同一个地方反复受挫，我痛心疾首。\" 这一原则的本质是对用户时间和信任的尊重，也是他后来在美团强调\"靠谱\"这一品牌特质的起点。",
+          "sourceDigest": "sha256-a1897ab28c332c7aef1d93feb48b67517d663c54c253c7fbee2ddb1cb1e3cadd",
+          "source": "content/philosophies/产品思维.md#repeat"
+        }
+      ],
+      "answer": {
+        "status": "PARTIAL",
+        "text": "",
+        "claims": [],
+        "citations": [],
+        "gaps": [
+          {
+            "subquestion": "有哪些证据表明王兴反对有用优先？",
+            "reason": "required-evidence-missing"
+          },
+          {
+            "subquestion": "有哪些证据表明王兴反对有用优先？",
+            "reason": "UNSATISFIED_EVIDENCE_REQUIREMENTS"
+          }
+        ]
+      },
+      "receipt": {
+        "traceRoot": "sha256-81a540a75f2d93b03239617e8133176b1423471d231be455699a84ad97c5fcce",
+        "answerRoot": "sha256-f57020063313b888f3525cb8521b71081e9506a779671c19352101b0816ebd3a",
+        "evidenceRoot": "sha256-508377ea50343210c57a1b1dbdd48565c8602f5bb4dfb8716bb76be4684d7cd7"
+      },
+      "karEvaluations": [
+        {
+          "proposition": "有哪些证据表明王兴反对有用优先？",
+          "status": "UNSATISFIED_EVIDENCE_REQUIREMENTS",
+          "karRoot": "sha256-5f69552fb8efc632672141935f89f477a1e31157da571effe1bd4d3f48724117",
+          "evidenceSetRoot": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "planDigest": "sha256-42e60467a4379aedc11b41f716ceef3174fd95f509157c38afb8e19128a0f249"
+        }
+      ],
+      "karPlan": {
+        "version": 1,
+        "anchor": {
+          "mode": "supplied",
+          "witness": [
+            {
+              "nodeId": "sha256-a6c60c28d55ac804f023abc812ae63120cc53f5d40cca1b3ee01da11b9ad55bd"
+            }
+          ]
+        },
+        "frontierMap": {
+          "supports": "F_S",
+          "qualifies": "F_Q",
+          "applies": "F_S",
+          "opposes": "F_O"
+        },
+        "depth": 2,
+        "cardinalityBound": 8,
+        "coverageMode": "requirements",
+        "requirements": {
+          "F_S": [
+            "user-value"
+          ],
+          "F_O": [
+            "counterexample"
+          ],
+          "F_Q": [],
+          "F_T": [],
+          "F_A": []
+        },
+        "floors": {
+          "F_S": "1",
+          "F_O": "1",
+          "F_Q": "0",
+          "F_T": "0",
+          "F_A": "0"
+        },
+        "profile": "minimum-cover",
+        "asOf": "2026-12-19",
+        "minAuthority": null,
+        "bounds": {
+          "maxAnchorNodes": 8,
+          "maxClosureNodes": 32,
+          "maxClosureEdges": 32,
+          "maxFrontierEvidence": 8,
+          "maxRequirementsPerFrontier": 4,
+          "maxEvidenceBindings": 8,
+          "maxCoverVisits": 1000
+        },
+        "lexical": null
+      }
+    },
+    "cortexVerification": {
+      "ok": true,
+      "traceRoot": "sha256-81a540a75f2d93b03239617e8133176b1423471d231be455699a84ad97c5fcce",
+      "answerRoot": "sha256-f57020063313b888f3525cb8521b71081e9506a779671c19352101b0816ebd3a",
+      "evidenceRoot": "sha256-508377ea50343210c57a1b1dbdd48565c8602f5bb4dfb8716bb76be4684d7cd7"
+    }
+  }
+]

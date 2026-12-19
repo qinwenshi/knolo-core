@@ -1,0 +1,73 @@
+{
+  "format": "ceg-source-1",
+  "concepts": {
+    "wang-product": {
+      "label": "王兴的产品思维"
+    },
+    "user-value": {
+      "label": "有用优先于好用"
+    },
+    "usability-boundary": {
+      "label": "易用性的边界"
+    },
+    "avoid-repeat": {
+      "label": "避免用户重复受挫"
+    }
+  },
+  "evidence": {
+    "value": {
+      "objectId": "sha256-93555c5b139cdaa7192b04a6ef1dcece4ff5b4ef8a3cb1851521cd3909d31e64"
+    },
+    "boundary": {
+      "objectId": "sha256-6a5c78853ead57561c6ff22cc889b54931e7f6120f5de8657078d989b52d6a95"
+    },
+    "repeat": {
+      "objectId": "sha256-6cfc391c827f59d352ea7bb76a868c456504852d0c47c14b9920677ff4170ebd"
+    }
+  },
+  "relations": [
+    {
+      "from": "wang-product",
+      "type": "supports",
+      "to": "user-value"
+    },
+    {
+      "from": "wang-product",
+      "type": "qualifies",
+      "to": "usability-boundary"
+    },
+    {
+      "from": "wang-product",
+      "type": "applies",
+      "to": "avoid-repeat"
+    }
+  ],
+  "bindings": [
+    {
+      "concept": "user-value",
+      "evidence": "value",
+      "requirements": [
+        "user-value"
+      ]
+    },
+    {
+      "concept": "usability-boundary",
+      "evidence": "boundary",
+      "requirements": [
+        "usability-boundary"
+      ]
+    },
+    {
+      "concept": "avoid-repeat",
+      "evidence": "repeat",
+      "requirements": [
+        "avoid-repeat"
+      ]
+    }
+  ],
+  "requirements": [
+    "user-value",
+    "usability-boundary",
+    "avoid-repeat"
+  ]
+}

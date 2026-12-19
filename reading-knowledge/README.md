@@ -19,3 +19,11 @@
     node build-semantic.mjs
 
 最后一步会调用本机模型重新生成向量。V4 文件、V5 镜像和语义索引分别保存在 dist/。镜像变化或模型变化时需要重建语义索引。
+
+## V6 证据试点
+
+见 [v6-pilot/README.md](v6-pilot/README.md)。试点使用 KAR 和 Cortex 检查王兴产品思维的证据覆盖，运行 `node v6-pilot/run.mjs` 查看结果。
+
+## V6 全库
+
+见 [v6-library/README.md](v6-library/README.md)。先运行 `node v6-library/build.mjs` 构建全库索引，再用 `node v6-library/query.mjs "问题"` 查询。

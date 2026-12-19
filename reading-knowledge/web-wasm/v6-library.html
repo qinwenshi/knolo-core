@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V6 全库查询</title>
+<style>
+body{font:16px/1.65 system-ui,sans-serif;color:#24332c;background:#f5f6f1;margin:0}
+main{max-width:900px;margin:32px auto;padding:0 20px}a{color:#315d43}
+form,article{background:white;border:1px solid #d5ddd3;border-radius:14px;padding:20px;margin:16px 0}
+input,select,button{font:inherit;padding:10px;border:1px solid #b8c7ba;border-radius:8px}
+input{width:100%;box-sizing:border-box;margin:8px 0}button{background:#315d43;color:white;cursor:pointer}
+small,#status{color:#486451;overflow-wrap:anywhere}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}
+</style>
+<main>
+<a href="/">返回知识库</a> · <a href="/v6-library-report.html">全库评测报告</a>
+<h1>V6 全库查询</h1>
+<p>检索笔记原文，核验段落的文档归属。支持关系和观点判断仍需阅读原文。</p>
+<form id="form">
+<label for="question">问题</label>
+<input id="question" required placeholder="例如 王兴如何看待产品的用户价值">
+<label for="mode">检索方式</label>
+<select id="mode"><option value="lexical">关键词</option><option value="hybrid">混合 · 需要本机 Ollama</option><option value="semantic">语义 · 需要本机 Ollama</option></select>
+<button>查询</button>
+</form>
+<p id="status" role="status"></p>
+<section id="results"></section>
+</main>
+<script type="module" src="/v6-library.js"></script>
+</html>
